@@ -9,8 +9,11 @@ class BankAccount {
     }
     withdraw(){
         return (this.balance-ownerValue);
+        if(this.balance - ownerValue < 0 ){
+            return 'Uldegdel hureltsehgui bn';
+        }
     }
-    
 };
 const ownerOne = new BankAccount ("Bat", 300000);
-console.log(ownerOne.deposit());
+
+ 
